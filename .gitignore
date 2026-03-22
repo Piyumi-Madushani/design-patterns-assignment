@@ -1,0 +1,30 @@
+# Compiled files
+*.class
+
+# Logs
+*.log
+
+# Build folders
+/target/
+/build/
+/dist/
+
+# NetBeans files
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment files
+.env
+
+# JAR files (optional)
+*.jar
